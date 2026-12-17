@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep the clinic landing page in the TanStack Start index route, with client-safe contact data in src/lib; the requested experience is one page with direct WhatsApp contact and no account or data persistence.
