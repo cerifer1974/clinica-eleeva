@@ -228,7 +228,8 @@ details[open] .faq-minus { display:block; }
   transform: translateY(20px);
   transition: opacity 500ms var(--ease-out), transform 500ms var(--ease-out);
 }
-.reveal-stagger.is-visible > * {
+.reveal-stagger.is-visible > *,
+.reveal-stagger > *.is-visible {
   opacity: 1;
   transform: translateY(0);
 }
