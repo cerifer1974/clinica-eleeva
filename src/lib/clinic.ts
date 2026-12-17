@@ -1,6 +1,7 @@
-export const whatsappNumber = "5519996574974";
+const getWhatsAppNumber = () => import.meta.env.VITE_WHATSAPP_NUMBER ?? "5519996574974";
+
 export function whatsappUrl(message = "Olá! Gostaria de agendar uma avaliação na Clínica Eleeva.") {
-  return `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+  return `https://wa.me/${getWhatsAppNumber()}?text=${encodeURIComponent(message)}`;
 }
 export const concerns = [
   { id: "manchas", label: "Manchas", treatment: "ResetFace", description: "Manchas solares e melasma controlado estão entre as condições abordadas pelo ResetFace. A avaliação define se o protocolo é adequado à sua pele." },
